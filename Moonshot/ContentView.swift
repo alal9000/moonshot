@@ -48,7 +48,7 @@ struct ContentView: View {
                                 RoundedRectangle(cornerRadius: 10)
                                     .stroke(.lightBackground)
                                 )
-                                
+                                    
                         }
                     }
                 }
