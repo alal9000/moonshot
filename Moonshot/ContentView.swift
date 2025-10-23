@@ -54,7 +54,7 @@ struct ContentView: View {
                 }
                 .padding([.horizontal, .bottom])
             }
-            .navigationTitle("Moonshot")
+            .navigationTitle("MoonShot")
             .background(.darkBackground)
             .preferredColorScheme(.dark)
         }
